@@ -1,0 +1,243 @@
+order_id,order_date,region,category,channel,units,unit_price,discount,revenue,delivery_days,returned,return_status,constant_code,notes
+ORD-1000,2025-01-01,North,Apparel,Partner,1,29.0,0.0,29.0,5,No,Not requested,Retail,standard
+ORD-1001,2025-01-01,South,Electronics,Partner,8,129.0,0.0,1032.0,9,No,Not requested,Retail,gift
+ORD-1002,2025-01-02,West,Home,Partner,5,29.0,0.2,116.0,7,No,Not requested,Retail,
+ORD-1003,2025-01-02,,Electronics,Store,8,49.0,0.1,352.8,10,No,Not requested,Retail,priority
+ORD-1004,2025-01-03,North,Home,Partner,3,,0.0,58.5,7,No,Not requested,Retail,standard
+ORD-1005,2025-01-03,East,Apparel,Partner,2,129.0,0.05,245.1,10,No,Not requested,Retail,priority
+ORD-1006,2025-01-04,East,Apparel,Store,7,129.0,0.2,722.4,5,No,Not requested,Retail,gift
+ORD-1007,2025-01-04,West,Electronics,Web,2,49.0,0.1,88.2,8,No,Not requested,Retail,priority
+ORD-1008,2025-01-05,West,Home,Store,2,19.5,0.0,39.0,45,No,Not requested,Retail,priority
+ORD-1009,2025-01-05,,Electronics,Store,8,19.5,0.1,140.4,5,Yes,Processed,Retail,priority
+ORD-1010,2025-01-06,North,Apparel,Partner,8,79.0,0.1,568.8,5,No,Not requested,Retail,
+ORD-1011,2025-01-06,North,Electronics,Store,10,129.0,0.2,1032.0,8,No,Not requested,Retail,standard
+ORD-1012,2025-01-07,South,Office,Web,5,29.0,0.05,137.75,11,No,Not requested,Retail,
+ORD-1013,2025-01-07,North,Apparel,Store,3,79.0,0.0,237.0,4,No,Not requested,Retail,standard
+ORD-1014,2025-01-08,South,Electronics,Partner,3,49.0,0.0,147.0,4,No,Not requested,Retail,
+ORD-1015,2025-01-08,West,Home,Partner,3,129.0,0.05,367.65,4,No,Not requested,Retail,standard
+ORD-1016,2025-01-09,South,Office,Partner,2,29.0,0.0,58.0,3,No,Not requested,Retail,standard
+ORD-1017,2025-01-09,West,Office,Partner,8,129.0,0.0,1032.0,6,No,Not requested,Retail,standard
+ORD-1018,2025-01-10,West,Office,Store,9,79.0,0.05,675.45,8,Yes,Processed,Retail,gift
+ORD-1019,2025-01-10,South,Electronics,Web,6,,0.0,117.0,2,No,Not requested,Retail,standard
+ORD-1020,2025-01-11,East,Electronics,Partner,8,129.0,0.05,980.4,5,No,Not requested,Retail,priority
+ORD-1021,2025-01-11,,Electronics,Partner,5,129.0,0.0,645.0,9,No,Not requested,Retail,
+ORD-1022,2025-01-12,South,Apparel,Partner,9,129.0,0.0,1161.0,10,No,Not requested,Retail,standard
+ORD-1023,2025-01-12,North,Apparel,Partner,4,19.5,0.0,78.0,8,No,Not requested,Retail,
+ORD-1024,2025-01-13,East,Office,Web,6,29.0,0.1,156.6,8,No,Not requested,Retail,
+ORD-1025,2025-01-13,West,Apparel,Store,1,29.0,0.1,26.1,2,No,Not requested,Retail,priority
+ORD-1026,2025-01-14,East,Electronics,Partner,3,129.0,0.1,348.3,5,No,Not requested,Retail,
+ORD-1027,2025-01-14,West,Apparel,Store,6,19.5,0.1,105.3,5,No,Not requested,Retail,standard
+ORD-1028,2025-01-15,East,Electronics,Partner,2,79.0,0.1,142.2,1,No,Not requested,Retail,standard
+ORD-1029,2025-01-15,West,Office,Partner,4,49.0,0.05,186.2,2,No,Not requested,Retail,standard
+ORD-1030,2025-01-16,South,Office,Partner,1,29.0,0.1,26.1,7,No,Not requested,Retail,
+ORD-1031,2025-01-16,South,Office,Web,5,19.5,0.0,97.5,5,No,Not requested,Retail,gift
+ORD-1032,2025-01-17,South,Office,Web,2,129.0,0.05,245.1,9,No,Not requested,Retail,gift
+ORD-1033,2025-01-17,West,Apparel,Web,6,29.0,0.2,139.2,5,No,Not requested,Retail,standard
+ORD-1034,2025-01-18,North,Electronics,Store,4,49.0,0.1,176.4,5,Yes,Processed,Retail,
+ORD-1035,2025-01-18,,Apparel,Web,8,49.0,0.2,313.6,6,No,Not requested,Retail,
+ORD-1036,2025-01-19,South,Apparel,Store,1,49.0,0.0,49.0,4,No,Not requested,Retail,standard
+ORD-1037,2025-01-19,South,Apparel,Web,7,19.5,0.0,136.5,10,No,Not requested,Retail,priority
+ORD-1038,2025-01-20,North,Electronics,Partner,1,129.0,0.0,129.0,11,No,Not requested,Retail,standard
+ORD-1039,2025-01-20,South,Electronics,Partner,9,49.0,0.0,441.0,4,No,Not requested,Retail,gift
+ORD-1040,2025-01-21,West,Apparel,Web,4,129.0,0.05,490.2,7,No,Not requested,Retail,gift
+ORD-1041,2025-01-21,West,Apparel,Web,1,79.0,0.1,71.1,11,No,Not requested,Retail,standard
+ORD-1042,2025-01-22,North,Office,Web,4,,0.0,516.0,4,Yes,Processed,Retail,
+ORD-1043,2025-01-22,East,Office,Partner,8,19.5,0.2,124.8,9,No,Not requested,Retail,standard
+ORD-1044,2025-01-23,West,Home,Store,4,29.0,0.0,116.0,3,Yes,Processed,Retail,
+ORD-1045,2025-01-23,North,Electronics,Web,6,129.0,0.0,774.0,2,Yes,Processed,Retail,gift
+ORD-1046,2025-01-24,East,Home,Web,11,49.0,0.1,485.1,7,No,Not requested,Retail,priority
+ORD-1047,2025-01-24,East,Apparel,Store,10,79.0,0.0,790.0,6,No,Not requested,Retail,
+ORD-1048,2025-01-25,South,Apparel,Store,2,29.0,0.0,58.0,2,No,Not requested,Retail,gift
+ORD-1049,2025-01-25,East,Home,Store,11,79.0,0.05,825.55,9,No,Not requested,Retail,gift
+ORD-1050,2025-01-26,South,Electronics,Partner,6,19.5,0.05,111.15,4,Yes,Processed,Retail,priority
+ORD-1051,2025-01-26,North,Home,Store,1,79.0,0.0,79.0,5,No,Not requested,Retail,
+ORD-1052,2025-01-27,West,Apparel,Web,3,29.0,0.1,78.3,5,No,Not requested,Retail,gift
+ORD-1053,2025-01-27,East,Apparel,Partner,10,129.0,0.05,1225.5,9,No,Not requested,Retail,standard
+ORD-1054,2025-01-28,West,Office,Web,9,29.0,0.05,247.95,7,Yes,Processed,Retail,priority
+ORD-1055,2025-01-28,South,Electronics,Partner,3,19.5,0.0,58.5,1,No,Not requested,Retail,
+ORD-1056,2025-01-29,East,Home,Web,2,19.5,0.2,31.2,1,No,Not requested,Retail,priority
+ORD-1057,2025-01-29,North,Office,Web,7,19.5,0.0,136.5,3,No,Not requested,Retail,standard
+ORD-1058,2025-01-30,East,Electronics,Web,6,29.0,0.0,174.0,5,Yes,Processed,Retail,standard
+ORD-1059,2025-01-30,North,Electronics,Web,9,79.0,0.1,639.9,8,Yes,Processed,Retail,standard
+ORD-1060,2025-01-31,South,Apparel,Web,1,19.5,0.0,19.5,8,No,Not requested,Retail,standard
+ORD-1061,2025-01-31,North,Office,Store,10,19.5,0.1,175.5,6,No,Not requested,Retail,gift
+ORD-1062,2025-02-01,South,Home,Partner,7,129.0,0.1,812.7,1,No,Not requested,Retail,priority
+ORD-1063,2025-02-01,North,Apparel,Store,11,79.0,0.0,869.0,6,Yes,Processed,Retail,
+ORD-1064,2025-02-02,South,Apparel,Partner,1,29.0,0.1,26.1,11,No,Not requested,Retail,priority
+ORD-1065,2025-02-02,South,Home,Web,7,79.0,0.1,497.7,5,Yes,Processed,Retail,priority
+ORD-1066,2025-02-03,North,Home,Store,2,19.5,0.05,37.05,9,No,Not requested,Retail,priority
+ORD-1067,2025-02-03,West,Apparel,Store,10,129.0,0.05,1225.5,9,No,Not requested,Retail,
+ORD-1068,2025-02-04,West,Office,Store,10,49.0,0.05,465.5,1,Yes,Processed,Retail,standard
+ORD-1069,2025-02-04,North,Apparel,Web,6,19.5,0.2,93.6,8,No,Not requested,Retail,
+ORD-1070,2025-02-05,North,Electronics,Partner,2,129.0,0.1,232.2,2,No,Not requested,Retail,standard
+ORD-1071,2025-02-05,South,Home,Web,3,29.0,0.0,87.0,2,No,Not requested,Retail,gift
+ORD-1072,2025-02-06,East,Office,Partner,7,79.0,0.1,497.7,2,No,Not requested,Retail,standard
+ORD-1073,2025-02-06,North,Office,Partner,2,79.0,0.05,150.1,6,Yes,Processed,Retail,priority
+ORD-1074,2025-02-07,South,Electronics,Store,7,19.5,0.0,136.5,2,No,Not requested,Retail,standard
+ORD-1075,2025-02-07,West,Electronics,Partner,6,29.0,0.05,165.3,11,No,Not requested,Retail,gift
+ORD-1076,2025-02-08,West,Home,Store,9,79.0,0.05,675.45,8,Yes,Processed,Retail,priority
+ORD-1077,2025-02-08,South,Electronics,Store,9,29.0,0.05,247.95,11,No,Not requested,Retail,standard
+ORD-1078,2025-02-09,West,Electronics,Store,11,129.0,0.2,1135.2,3,No,Not requested,Retail,
+ORD-1079,2025-02-09,North,Electronics,Web,5,19.5,0.1,87.75,10,No,Not requested,Retail,gift
+ORD-1080,2025-02-10,North,Office,Partner,5,79.0,0.0,395.0,10,No,Not requested,Retail,gift
+ORD-1081,2025-02-10,East,Home,Web,8,19.5,0.0,156.0,2,No,Not requested,Retail,gift
+ORD-1082,2025-02-11,West,Office,Store,3,19.5,0.0,58.5,5,No,Not requested,Retail,standard
+ORD-1083,2025-02-11,East,Home,Web,2,49.0,0.2,78.4,1,No,Not requested,Retail,priority
+ORD-1084,2025-02-12,West,Electronics,Store,4,,0.05,186.2,1,Yes,Processed,Retail,priority
+ORD-1085,2025-02-12,East,Electronics,Store,11,19.5,0.05,203.77,7,No,Not requested,Retail,priority
+ORD-1086,2025-02-13,West,Apparel,Store,11,19.5,0.2,171.6,11,No,Not requested,Retail,
+ORD-1087,2025-02-13,North,Apparel,Store,6,49.0,0.1,264.6,11,Yes,Processed,Retail,
+ORD-1088,2025-02-14,East,Electronics,Partner,10,49.0,0.0,490.0,5,No,Not requested,Retail,
+ORD-1089,2025-02-14,South,Apparel,Store,10,79.0,0.0,790.0,7,No,Not requested,Retail,gift
+ORD-1090,2025-02-15,North,Home,Web,1,79.0,0.05,75.05,11,No,Not requested,Retail,
+ORD-1091,2025-02-15,North,Apparel,Store,9,49.0,0.05,418.95,1,No,Not requested,Retail,gift
+ORD-1092,2025-02-16,East,Home,Web,1,19.5,0.0,19.5,3,No,Not requested,Retail,
+ORD-1093,2025-02-16,North,Electronics,Store,9,79.0,0.05,675.45,4,No,Not requested,Retail,
+ORD-1094,2025-02-17,,Electronics,Web,2,79.0,0.2,126.4,8,No,Not requested,Retail,
+ORD-1095,2025-02-17,East,Apparel,Partner,5,129.0,0.1,580.5,1,No,Not requested,Retail,priority
+ORD-1096,2025-02-18,South,Home,Web,11,79.0,0.0,869.0,10,Yes,Processed,Retail,standard
+ORD-1097,2025-02-18,East,Apparel,Partner,2,19.5,0.1,35.1,8,No,Not requested,Retail,gift
+ORD-1098,2025-02-19,East,Apparel,Web,1,19.5,0.0,19.5,11,No,Not requested,Retail,priority
+ORD-1099,2025-02-19,South,Apparel,Store,6,79.0,0.2,379.2,4,No,Not requested,Retail,standard
+ORD-1100,2025-02-20,South,Home,Store,7,49.0,0.05,325.85,4,No,Not requested,Retail,standard
+ORD-1101,2025-02-20,North,Electronics,Store,4,79.0,0.1,284.4,5,No,Not requested,Retail,
+ORD-1102,2025-02-21,South,Electronics,Partner,5,29.0,0.1,130.5,4,No,Not requested,Retail,priority
+ORD-1103,2025-02-21,West,Office,Partner,5,49.0,0.2,196.0,2,No,Not requested,Retail,priority
+ORD-1104,2025-02-22,East,Office,Partner,3,19.5,0.05,55.58,7,No,Not requested,Retail,
+ORD-1105,2025-02-22,West,Home,Web,11,29.0,0.05,303.05,10,Yes,Processed,Retail,gift
+ORD-1106,2025-02-23,South,Office,Partner,4,129.0,0.0,516.0,8,No,Not requested,Retail,priority
+ORD-1107,2025-02-23,West,Office,Partner,4,19.5,0.05,74.1,5,Yes,Processed,Retail,gift
+ORD-1108,2025-02-24,East,Electronics,Web,3,49.0,0.0,147.0,3,No,Not requested,Retail,standard
+ORD-1109,2025-02-24,East,Home,Store,9,29.0,0.0,261.0,7,No,Not requested,Retail,
+ORD-1110,2025-02-25,West,Home,Store,8,19.5,0.05,148.2,9,No,Not requested,Retail,gift
+ORD-1111,2025-02-25,South,Electronics,Web,2,49.0,0.05,93.1,4,No,Not requested,Retail,gift
+ORD-1112,2025-02-26,East,Electronics,Partner,10,19.5,0.0,195.0,8,Yes,Processed,Retail,standard
+ORD-1113,2025-02-26,East,Apparel,Partner,7,129.0,0.05,857.85,1,No,Not requested,Retail,standard
+ORD-1114,2025-02-27,West,Electronics,Web,7,29.0,0.0,203.0,3,No,Not requested,Retail,gift
+ORD-1115,2025-02-27,West,Electronics,Web,4,29.0,0.0,116.0,3,No,Not requested,Retail,standard
+ORD-1116,2025-02-28,East,Apparel,Web,1,79.0,0.05,75.05,8,No,Not requested,Retail,priority
+ORD-1117,2025-02-28,North,Apparel,Partner,3,129.0,0.1,348.3,4,No,Not requested,Retail,priority
+ORD-1118,2025-03-01,North,Electronics,Store,1,129.0,0.0,129.0,11,No,Not requested,Retail,priority
+ORD-1119,2025-03-01,North,Home,Web,5,79.0,0.05,375.25,7,No,Not requested,Retail,
+ORD-1120,2025-03-02,East,Home,Web,5,79.0,0.1,355.5,4,No,Not requested,Retail,priority
+ORD-1121,2025-03-02,South,Apparel,Partner,11,29.0,0.05,303.05,6,No,Not requested,Retail,priority
+ORD-1122,2025-03-03,East,Electronics,Partner,2,129.0,0.1,232.2,9,No,Not requested,Retail,priority
+ORD-1123,2025-03-03,North,Electronics,Partner,7,49.0,0.0,343.0,5,No,Not requested,Retail,gift
+ORD-1124,2025-03-04,South,Electronics,Partner,7,79.0,0.1,497.7,8,Yes,Processed,Retail,gift
+ORD-1125,2025-03-04,East,Apparel,Web,6,19.5,0.05,111.15,9,No,Not requested,Retail,standard
+ORD-1126,2025-03-05,East,Apparel,Store,6,,0.05,165.3,2,No,Not requested,Retail,
+ORD-1127,2025-03-05,North,Electronics,Web,9,129.0,0.05,1102.95,9,No,Not requested,Retail,
+ORD-1128,2025-03-06,East,Office,Partner,10,129.0,0.1,1161.0,8,No,Not requested,Retail,gift
+ORD-1129,2025-03-06,East,Apparel,Web,6,49.0,0.05,279.3,6,No,Not requested,Retail,standard
+ORD-1130,2025-03-07,North,Office,Partner,4,19.5,0.1,70.2,7,No,Not requested,Retail,priority
+ORD-1131,2025-03-07,North,Electronics,Web,2,19.5,0.1,35.1,8,No,Not requested,Retail,gift
+ORD-1132,2025-03-08,East,Home,Web,5,129.0,0.05,612.75,4,No,Not requested,Retail,priority
+ORD-1133,2025-03-08,West,Home,Partner,2,79.0,0.0,158.0,10,No,Not requested,Retail,gift
+ORD-1134,2025-03-09,South,Office,Partner,6,19.5,0.2,93.6,6,No,Not requested,Retail,gift
+ORD-1135,2025-03-09,South,Apparel,Store,8,129.0,0.05,980.4,5,No,Not requested,Retail,priority
+ORD-1136,2025-03-10,West,Office,Web,10,79.0,0.0,790.0,4,No,Not requested,Retail,standard
+ORD-1137,2025-03-10,North,Electronics,Partner,6,79.0,0.1,426.6,6,No,Not requested,Retail,gift
+ORD-1138,2025-03-11,North,Apparel,Partner,9,79.0,0.0,711.0,2,No,Not requested,Retail,priority
+ORD-1139,2025-03-11,South,Home,Web,3,129.0,0.0,387.0,9,No,Not requested,Retail,priority
+ORD-1140,2025-03-12,East,Home,Partner,6,19.5,0.1,105.3,8,No,Not requested,Retail,priority
+ORD-1141,2025-03-12,North,Electronics,Web,11,29.0,0.0,319.0,2,No,Not requested,Retail,gift
+ORD-1142,2025-03-13,East,Electronics,Partner,5,49.0,0.0,245.0,1,No,Not requested,Retail,standard
+ORD-1143,2025-03-13,South,Apparel,Web,3,49.0,0.0,147.0,3,No,Not requested,Retail,priority
+ORD-1144,2025-03-14,West,Apparel,Store,1,129.0,0.0,129.0,7,No,Not requested,Retail,standard
+ORD-1145,2025-03-14,West,Office,Partner,9,49.0,0.05,418.95,4,No,Not requested,Retail,priority
+ORD-1146,2025-03-15,West,Office,Web,3,19.5,0.0,58.5,3,No,Not requested,Retail,standard
+ORD-1147,2025-03-15,South,Electronics,Store,4,79.0,0.0,316.0,2,No,Not requested,Retail,standard
+ORD-1148,2025-03-16,West,Apparel,Store,7,79.0,0.0,553.0,10,No,Not requested,Retail,standard
+ORD-1149,2025-03-16,West,Apparel,Partner,9,29.0,0.05,247.95,4,Yes,Processed,Retail,
+ORD-1150,2025-03-17,,Apparel,Web,5,49.0,0.2,196.0,9,No,Not requested,Retail,gift
+ORD-1151,2025-03-17,East,Electronics,Store,6,79.0,0.05,450.3,1,No,Not requested,Retail,standard
+ORD-1152,2025-03-18,East,Apparel,Web,10,19.5,0.2,156.0,9,No,Not requested,Retail,
+ORD-1153,2025-03-18,South,Office,Partner,1,49.0,0.05,46.55,5,No,Not requested,Retail,gift
+ORD-1154,2025-03-19,South,Electronics,Web,2,29.0,0.0,58.0,8,No,Not requested,Retail,priority
+ORD-1155,2025-03-19,North,Office,Web,8,29.0,0.05,220.4,10,No,Not requested,Retail,
+ORD-1156,2025-03-20,East,Home,Web,9,19.5,0.05,166.72,4,No,Not requested,Retail,standard
+ORD-1157,2025-03-20,West,Electronics,Web,4,79.0,0.1,284.4,1,Yes,Processed,Retail,standard
+ORD-1158,2025-03-21,South,Apparel,Partner,10,29.0,0.0,290.0,8,No,Not requested,Retail,
+ORD-1159,2025-03-21,South,Electronics,Store,5,29.0,0.1,130.5,7,No,Not requested,Retail,gift
+ORD-1160,2025-03-22,North,Electronics,Store,11,49.0,0.0,539.0,3,No,Not requested,Retail,
+ORD-1161,2025-03-22,North,Office,Store,8,29.0,0.0,232.0,9,No,Not requested,Retail,
+ORD-1162,2025-03-23,West,Home,Partner,11,129.0,0.0,1419.0,1,No,Not requested,Retail,priority
+ORD-1163,2025-03-23,West,Office,Store,11,129.0,0.0,1419.0,7,No,Not requested,Retail,gift
+ORD-1164,2025-03-24,South,Home,Store,11,29.0,0.0,319.0,6,No,Not requested,Retail,standard
+ORD-1165,2025-03-24,West,Office,Partner,5,29.0,0.0,145.0,7,No,Not requested,Retail,priority
+ORD-1166,2025-03-25,South,Home,Web,1,19.5,0.1,17.55,11,No,Not requested,Retail,priority
+ORD-1167,2025-03-25,South,Apparel,Store,8,29.0,0.0,232.0,1,No,Not requested,Retail,gift
+ORD-1168,2025-03-26,North,Office,Partner,2,19.5,0.0,39.0,9,No,Not requested,Retail,gift
+ORD-1169,2025-03-26,North,Home,Store,6,129.0,0.0,774.0,10,Yes,Processed,Retail,
+ORD-1170,2025-03-27,West,Apparel,Web,9,19.5,0.1,157.95,1,No,Not requested,Retail,priority
+ORD-1171,2025-03-27,South,Electronics,Web,8,129.0,0.1,928.8,7,No,Not requested,Retail,standard
+ORD-1172,2025-03-28,East,Electronics,Partner,9,79.0,0.1,639.9,10,No,Not requested,Retail,gift
+ORD-1173,2025-03-28,East,Apparel,Store,2,129.0,0.0,258.0,7,No,Not requested,Retail,standard
+ORD-1174,2025-03-29,North,Home,Store,1,79.0,0.0,79.0,8,Yes,Processed,Retail,gift
+ORD-1175,2025-03-29,South,Apparel,Web,11,19.5,0.0,214.5,5,No,Not requested,Retail,
+ORD-1176,2025-03-30,South,Office,Web,7,19.5,0.0,136.5,6,No,Not requested,Retail,gift
+ORD-1177,2025-03-30,North,Office,Partner,2,129.0,0.0,258.0,11,No,Not requested,Retail,
+ORD-1178,2025-03-31,East,Office,Web,1,129.0,0.2,103.2,6,Yes,Processed,Retail,standard
+ORD-1179,2025-03-31,North,Office,Web,8,29.0,0.0,232.0,2,No,Not requested,Retail,standard
+ORD-1180,2025-04-01,South,Electronics,Partner,7,29.0,0.1,182.7,10,No,Not requested,Retail,gift
+ORD-1181,2025-04-01,North,Office,Store,1,79.0,0.2,63.2,4,No,Not requested,Retail,
+ORD-1182,2025-04-02,East,Home,Partner,9,49.0,0.05,418.95,11,No,Not requested,Retail,standard
+ORD-1183,2025-04-02,South,Apparel,Store,1,129.0,0.1,116.1,6,No,Not requested,Retail,priority
+ORD-1184,2025-04-03,North,Electronics,Store,2,49.0,0.05,93.1,4,No,Not requested,Retail,priority
+ORD-1185,2025-04-03,East,Office,Partner,10,79.0,0.0,790.0,10,No,Not requested,Retail,gift
+ORD-1186,2025-04-04,South,Apparel,Web,6,49.0,0.1,264.6,2,Yes,Processed,Retail,priority
+ORD-1187,2025-04-04,South,Office,Store,9,19.5,0.0,175.5,3,No,Not requested,Retail,
+ORD-1188,2025-04-05,South,Apparel,Web,1,29.0,0.0,29.0,1,No,Not requested,Retail,standard
+ORD-1189,2025-04-05,East,Electronics,Store,2,49.0,0.05,93.1,3,Yes,Processed,Retail,gift
+ORD-1190,2025-04-06,South,Home,Store,1,129.0,0.0,129.0,3,Yes,Processed,Retail,
+ORD-1191,2025-04-06,East,Electronics,Web,4,19.5,0.0,78.0,3,Yes,Processed,Retail,standard
+ORD-1192,2025-04-07,North,Home,Web,5,19.5,0.05,92.62,9,No,Not requested,Retail,
+ORD-1193,2025-04-07,East,Office,Web,1,129.0,0.1,116.1,8,No,Not requested,Retail,
+ORD-1194,2025-04-08,South,Office,Web,2,49.0,0.0,98.0,2,No,Not requested,Retail,
+ORD-1195,2025-04-08,West,Apparel,Web,11,29.0,0.0,319.0,9,No,Not requested,Retail,
+ORD-1196,2025-04-09,East,Office,Partner,5,49.0,0.05,232.75,1,No,Not requested,Retail,priority
+ORD-1197,2025-04-09,South,Home,Partner,10,29.0,0.0,290.0,5,No,Not requested,Retail,
+ORD-1198,2025-04-10,,Home,Store,4,129.0,0.0,516.0,11,No,Not requested,Retail,
+ORD-1199,2025-04-10,West,Home,Partner,9,29.0,0.0,261.0,6,No,Not requested,Retail,priority
+ORD-1200,2025-04-11,South,Apparel,Partner,10,19.5,0.1,175.5,11,No,Not requested,Retail,priority
+ORD-1201,2025-04-11,South,Electronics,Web,8,49.0,0.0,392.0,3,No,Not requested,Retail,standard
+ORD-1202,2025-04-12,West,Apparel,Web,1,29.0,0.1,26.1,4,No,Not requested,Retail,standard
+ORD-1203,2025-04-12,West,Electronics,Web,8,129.0,0.05,980.4,10,No,Not requested,Retail,priority
+ORD-1204,2025-04-13,South,Electronics,Store,11,49.0,0.1,485.1,9,No,Not requested,Retail,gift
+ORD-1205,2025-04-13,East,Office,Web,1,19.5,0.05,18.52,11,No,Not requested,Retail,
+ORD-1206,2025-04-14,South,Office,Partner,9,19.5,0.0,175.5,2,No,Not requested,Retail,priority
+ORD-1207,2025-04-14,East,Electronics,Web,1,129.0,0.05,122.55,7,No,Not requested,Retail,gift
+ORD-1208,2025-04-15,West,Electronics,Partner,10,129.0,0.05,1225.5,6,No,Not requested,Retail,priority
+ORD-1209,2025-04-15,North,Home,Store,4,49.0,0.0,196.0,8,No,Not requested,Retail,gift
+ORD-1210,2025-04-16,West,Home,Web,5,129.0,0.0,645.0,9,Yes,Processed,Retail,priority
+ORD-1211,2025-04-16,East,Office,Web,7,129.0,0.0,903.0,2,No,Not requested,Retail,
+ORD-1212,2025-04-17,North,Electronics,Web,4,19.5,0.1,70.2,11,No,Not requested,Retail,gift
+ORD-1213,2025-04-17,North,Electronics,Partner,10,79.0,0.05,750.5,6,Yes,Processed,Retail,priority
+ORD-1214,2025-04-18,North,Apparel,Partner,10,29.0,0.1,261.0,5,No,Not requested,Retail,priority
+ORD-1215,2025-04-18,North,Electronics,Store,5,29.0,0.0,145.0,11,No,Not requested,Retail,priority
+ORD-1216,2025-04-19,West,Electronics,Partner,9,49.0,0.1,396.9,4,No,Not requested,Retail,
+ORD-1217,2025-04-19,South,Electronics,Store,3,49.0,0.0,147.0,1,Yes,Processed,Retail,standard
+ORD-1218,2025-04-20,South,Apparel,Web,8,29.0,0.0,232.0,5,No,Not requested,Retail,priority
+ORD-1219,2025-04-20,West,Electronics,Web,7,79.0,0.0,553.0,8,No,Not requested,Retail,priority
+ORD-1220,2025-04-21,North,Home,Store,11,129.0,0.0,1419.0,2,No,Not requested,Retail,
+ORD-1221,2025-04-21,North,Electronics,Web,11,129.0,0.0,1419.0,5,No,Not requested,Retail,priority
+ORD-1222,2025-04-22,West,Home,Partner,9,29.0,0.0,261.0,2,No,Not requested,Retail,
+ORD-1223,2025-04-22,East,Home,Store,6,49.0,0.1,264.6,3,No,Not requested,Retail,priority
+ORD-1224,2025-04-23,South,Apparel,Web,4,49.0,0.1,176.4,2,No,Not requested,Retail,standard
+ORD-1225,2025-04-23,East,Apparel,Store,7,29.0,0.1,182.7,2,No,Not requested,Retail,priority
+ORD-1226,2025-04-24,West,Home,Web,1,19.5,0.1,17.55,6,Yes,Processed,Retail,priority
+ORD-1227,2025-04-24,South,Apparel,Web,4,79.0,0.0,316.0,4,Yes,Processed,Retail,standard
+ORD-1228,2025-04-25,West,Apparel,Partner,5,19.5,0.0,97.5,4,No,Not requested,Retail,
+ORD-1229,2025-04-25,West,Office,Store,9,19.5,0.1,157.95,11,No,Not requested,Retail,
+ORD-1230,2025-04-26,South,Office,Store,10,29.0,0.2,232.0,6,Yes,Processed,Retail,priority
+ORD-1231,2025-04-26,West,Apparel,Web,2,79.0,0.2,126.4,5,No,Not requested,Retail,
+ORD-1232,2025-04-27,West,Electronics,Partner,1,29.0,0.2,23.2,1,No,Not requested,Retail,standard
+ORD-1233,2025-04-27,West,Home,Web,8,29.0,0.05,220.4,5,No,Not requested,Retail,standard
+ORD-1234,2025-04-28,South,Apparel,Partner,9,49.0,0.0,441.0,11,No,Not requested,Retail,gift
+ORD-1235,2025-04-28,East,Electronics,Partner,3,79.0,0.0,237.0,9,No,Not requested,Retail,gift
+ORD-1236,2025-04-29,West,Apparel,Partner,7,29.0,0.05,192.85,5,Yes,Processed,Retail,standard
+ORD-1237,2025-04-29,North,Office,Web,8,19.5,0.0,156.0,1,No,Not requested,Retail,gift
+ORD-1238,2025-04-30,West,Apparel,Store,9,129.0,0.05,1102.95,4,No,Not requested,Retail,standard
+ORD-1239,2025-04-30,West,Apparel,Store,6,29.0,0.0,174.0,8,Yes,Processed,Retail,priority
+ORD-1004,2025-01-03,North,Home,Partner,3,,0.0,58.5,7,No,Not requested,Retail,standard
+ORD-1077,2025-02-08,South,Electronics,Store,9,29.0,0.05,247.95,11,No,Not requested,Retail,standard
